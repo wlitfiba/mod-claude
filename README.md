@@ -5,8 +5,8 @@ Mod personali per Claude Code, raccolte in un unico marketplace.
 | Mod | Cosa fa |
 |---|---|
 | `modello-leggero` | Smista i compiti al modello adatto (Haiku, Sonnet, Opus): strumento `delega`, comandi `/delega`, `/haiku`, `/auto`, scelta automatica del modello e contatore nella barra di stato. |
-| `ripristino-automatico` | Al 40% della finestra di utilizzo di 5 ore salva un punto di ripristino in `.claude/punti-ripristino/`, chiude la sessione e ne apre una nuova che riparte da lì. Comando manuale `/punto-ripristino`. |
-| `auto-compatta` | Compatta la conversazione ogni volta che il contesto cresce di 20 punti rispetto all'inizio della sessione. Comando `/autocompatta [stato \| on \| off \| 5-90]`. Riparte da zero dopo ogni `/clear` (anche quello del ripristino). |
+| `ripristino-automatico` | All'80% della finestra di utilizzo di 5 ore salva un punto di ripristino in `.claude/punti-ripristino/`, chiude la sessione e ne apre una nuova che riparte da lì. Comando manuale `/punto-ripristino`. |
+| `auto-compatta` | Compatta la conversazione ogni volta che il contesto cresce di 60 punti rispetto all'inizio della sessione. Comando `/autocompatta [stato \| on \| off \| 5-90]`. Riparte da zero dopo ogni `/clear` (anche quello del ripristino). |
 
 ## Installazione
 
