@@ -4,7 +4,7 @@ import type { EngineInterface, Register } from 'claude-code'
 // Claude espone due finestre: `five_hour` (limite di sessione, quello che si
 // azzera durante la giornata) e `seven_day` (settimanale). Non esiste una
 // finestra "giornaliera": la più vicina è `five_hour`.
-const SOGLIA = 40
+const SOGLIA = 80
 const FINESTRA = 'five_hour'
 const CARTELLA = '.claude/punti-ripristino'
 

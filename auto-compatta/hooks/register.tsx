@@ -5,7 +5,7 @@ import type { Stato } from '../types'
 
 const INIZIALE: Stato = {
   base: 0,
-  passo: 20,
+  passo: 60,
   attiva: true,
   // La prima misura della sessione diventa la base ("ultima partenza").
   daRibasare: true,

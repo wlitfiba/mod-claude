@@ -24,16 +24,16 @@ test('sotto soglia non fa nulla', async ($, on) => {
   const clock = mock.clock(on, { now: Date.UTC(2026, 10, 24, 9, 30) })
   mock.store(on)
   const r = motore(on)
-  await $.session.measure(misura(39.9) as never)
+  await $.session.measure(misura(79.9) as never)
   await clock.advance(1000)
   expect(r.comandi).toEqual([])
 })
 
-test('al 40% salva, chiude e riapre una sola volta per finestra', async ($, on) => {
+test('all\'80% salva, chiude e riapre una sola volta per finestra', async ($, on) => {
   const clock = mock.clock(on, { now: Date.UTC(2026, 10, 24, 9, 30) })
   mock.store(on)
   const r = motore(on)
-  await $.session.measure(misura(40) as never)
+  await $.session.measure(misura(80) as never)
   await clock.advance(1000)
   expect(r.scritti.length).toBe(1)
   expect(r.scritti[0]).toMatch(/punti-ripristino[\\/]2026-11-24_\d{4}_punto-ripristino\.md$/)
@@ -41,7 +41,7 @@ test('al 40% salva, chiude e riapre una sola volta per finestra', async ($, on) 
   expect(r.prompt.length).toBe(1)
   expect(r.prompt[0]).toContain('prova')
 
-  await $.session.measure(misura(45) as never)
+  await $.session.measure(misura(85) as never)
   await clock.advance(1000)
   expect(r.comandi).toEqual(['clear'])
 })
